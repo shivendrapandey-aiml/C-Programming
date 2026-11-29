@@ -1,8 +1,9 @@
 //WAP to print multiplication table of a given number n.
+
 #include<stdio.h>
 int main(){
     int n,i;
-    scanf("%d\n",&n);
+    scanf("%d",&n);
 
     for(i = 1 ; i <= 10; i++ ){
         printf(" %d\n",n*i);
@@ -10,6 +11,7 @@ int main(){
     return 0;
  
 }
+
 // #include<stdio.h>
 // int main(){
 //     int n,i;

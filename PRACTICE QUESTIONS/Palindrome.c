@@ -1,19 +1,18 @@
-//WAP to check weather a number is palindrome or not ?
+// //WAP to check weather a number is palindrome or not ?
 #include<stdio.h>
 int main(){
-    int num , original , reverse = 0 , rem ;
+    int num , rem , rev = 0 , original ;
 
-    printf("Enter a number:");
+    printf("Enter a number: ");
     scanf("%d",&num);
 
     original = num ;
 
-    while(num>0){
-        rem = num % 10 ;
-        reverse = reverse * 10 + rem;
-        num = num / 10 ;
+    for(num ; num > 0 ; num = num / 10){
+      rem = num % 10 ;
+      rev = rev * 10 + rem ;
     }
-    if(original==reverse){
+    if(original==rev){
         printf("palindrome number");
     }
     else{

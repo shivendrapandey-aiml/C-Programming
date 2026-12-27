@@ -1,3 +1,4 @@
+![C Programming](https://img.shields.io/badge/C_Programming-Completed-success?style=for-the-badge&logo=c)
 # C Programming
 
 A collection of my C programming practice programs, exercises, and problem-solving journey.
